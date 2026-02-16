@@ -84,11 +84,11 @@ const Hero: React.FC<HeroProps> = ({ setPage }) => {
             {/* Main Image */}
             <div className="relative z-10 w-full h-[400px] lg:h-[500px] rounded-3xl overflow-hidden shadow-2xl shadow-brand-900/10 transform -rotate-2 hover:rotate-0 transition-transform duration-700">
               <img
-                src="https://picsum.photos/800/1000?grayscale"
-                alt="Pristine living room"
+                src="https://images.unsplash.com/photo-1581578731117-10452b7bb5af?q=80&w=2070&auto=format&fit=crop"
+                alt="Professional cleaner maintaining a pristine home"
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               />
-              <div className="absolute inset-0 bg-brand-900/5 mix-blend-overlay"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-brand-900/20 to-transparent mix-blend-overlay"></div>
             </div>
 
             {/* Floating Cards */}
